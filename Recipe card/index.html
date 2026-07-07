@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Recipe Card</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="recipe-card">
+
+        <!-- Recipe Header -->
+        <header class="recipe-header">
+
+            <h1>🍫 Chocolate Cake</h1>
+
+            <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+
+            <div class="recipe-info">
+                <p>⏱ <strong>Preparation Time:</strong> 45 Minutes</p>
+                <p>👨‍👩‍👧‍👦 <strong>Servings:</strong> 8 People</p>
+            </div>
+
+        </header>
+
+        <!-- Ingredients -->
+        <section class="ingredients-section">
+
+            <button id="toggleIngredients">
+                Show Ingredients
+            </button>
+
+            <ul id="ingredients">
+                <li>2 cups All-Purpose Flour</li>
+                <li>1¾ cups Sugar</li>
+                <li>¾ cup Cocoa Powder</li>
+                <li>2 Eggs</li>
+                <li>1 cup Milk</li>
+                <li>½ cup Vegetable Oil</li>
+                <li>1 tsp Vanilla Extract</li>
+                <li>1½ tsp Baking Powder</li>
+                <li>½ tsp Salt</li>
+            </ul>
+
+        </section>
+
+        <!-- Cooking Steps -->
+        <section class="steps-section">
+
+            <button id="toggleSteps">
+                Show Steps
+            </button>
+
+            <ol id="steps">
+                <li>Preheat the oven to 180°C (350°F).</li>
+                <li>Mix flour, sugar, cocoa powder, baking powder and salt.</li>
+                <li>Add eggs, milk, oil and vanilla extract.</li>
+                <li>Beat the mixture until smooth.</li>
+                <li>Pour the batter into a greased cake pan.</li>
+                <li>Bake for about 35 minutes.</li>
+                <li>Allow the cake to cool before serving.</li>
+            </ol>
+
+        </section>
+
+        <!-- Progress Bar -->
+        <section class="progress-section">
+
+            <h3>Cooking Progress</h3>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+        </section>
+
+        <!-- Timer -->
+        <section class="timer-section">
+
+            <h3>⏲ Timer</h3>
+
+            <p id="timer">45:00</p>
+
+        </section>
+
+        <!-- Buttons -->
+        <section class="buttons">
+
+            <button id="startCooking">
+                Start Cooking
+            </button>
+
+            <button id="nextStep">
+                Next Step
+            </button>
+
+            <button onclick="window.print()">
+                Print Recipe
+            </button>
+
+        </section>
+
+    </div>
+
+    <!-- Completion Screen -->
+    <div id="completionScreen" class="completion-screen">
+
+        <div class="completion-card">
+
+            <h1>🎉 Well Done! 🎉</h1>
+
+            <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+
+            <h2>Your Chocolate Cake is Ready!</h2>
+
+            <p>🍫 It's time to enjoy your delicious homemade chocolate cake.</p>
+
+            <button onclick="location.reload()">
+                🍰 Cook Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Success Sound -->
+    <audio id="successSound">
+        <source src="C:\Users\shubh\Videos\New folder\Recipe card\audio\universfield-level-up-08-402152.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
